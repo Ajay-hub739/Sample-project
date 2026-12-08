@@ -59,6 +59,7 @@ export function Header() {
               src="/Untitled design (3).png"
               alt="GGS Utilities"
               className="header-logo-img"
+              decoding="async"
             />
           </Link>
         </div>
@@ -116,7 +117,7 @@ export function Header() {
 
         <div className="header-right" style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
           <Link to="/contact-us" style={{ display: 'flex', alignItems: 'center' }}>
-            <img src="/logo to add.png" alt="Get Started" style={{ height: '50px', objectFit: 'contain' }} />
+            <img src="/logo to add.png" alt="Get Started" style={{ height: '50px', objectFit: 'contain' }} decoding="async" />
           </Link>
           <button className={`hamburger ${menuOpen ? 'open' : ''}`} onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
             <span /><span /><span />
@@ -136,7 +137,7 @@ function Hero() {
     <section className="hero-split">
       {/* Left — Image */}
       <div className="hero-split-image">
-        <img src="/ggs-hero-image.png" alt="GGS Utilities Energy Consultancy" />
+        <img src="/ggs-hero-image.png" alt="GGS Utilities Energy Consultancy" fetchPriority="high" decoding="async" />
       </div>
 
       {/* Right — Content */}
@@ -199,7 +200,7 @@ function Partners() {
             {logos.map((logo, i) => (
               <SwiperSlide key={i}>
                 <figure className="partner-card">
-                  <img src={`/${logo}`} alt={`Partner ${i + 1}`} className="partner-img" />
+                  <img src={`/${logo}`} alt={`Partner ${i + 1}`} className="partner-img" loading="lazy" decoding="async" />
                 </figure>
               </SwiperSlide>
             ))}
@@ -314,7 +315,7 @@ function Services() {
         {services.map((s, i) => (
           <Link key={i} to={s.link} className={`service-card ${s.green ? 'service-card--green' : 'service-card--white'} fade-up`}>
             <div className="service-icon-wrap">
-              <img src={s.img} alt={s.title} className="service-icon-img" />
+              <img src={s.img} alt={s.title} className="service-icon-img" loading="lazy" decoding="async" />
             </div>
             <div className="service-text">
               <h3 className="service-title">{s.title}</h3>
@@ -443,6 +444,7 @@ function Testimonials() {
                   <p className="testi-text">"{r.text}"</p>
                   <div className="testi-author">
                     <img src={r.img} alt={r.name} className="testi-avatar"
+                      loading="lazy" decoding="async"
                       onError={(e) => { e.target.src = 'https://placehold.co/60x60/ccc/fff?text=' + r.name[0]; }} />
                     <div>
                       <strong className="testi-name">{r.name}</strong>
@@ -521,16 +523,16 @@ export function Footer() {
           {/* Column 1: Logos */}
           <div className="footer-col footer-logos">
             <Link to="/" className="logo-box">
-              <img src="/Untitled design (3).png" alt="GGS Utilities" />
+              <img src="/Untitled design (3).png" alt="GGS Utilities" loading="lazy" decoding="async" />
             </Link>
             <a href="https://www.disputeresolutionombudsman.org/" target="_blank" rel="noopener noreferrer" className="logo-box">
-              <img src="/dro-logo.png" alt="DRO Dispute Resolution Ombudsman" />
+              <img src="/dro-logo.png" alt="DRO Dispute Resolution Ombudsman" loading="lazy" decoding="async" />
             </a>
             <div className="logo-box">
-              <img src="/ECA-Final-Logos-Colour-03-e1757958919526.png" alt="ECA The Energy Consultants Association" />
+              <img src="/ECA-Final-Logos-Colour-03-e1757958919526.png" alt="ECA The Energy Consultants Association" loading="lazy" decoding="async" />
             </div>
             <div className="logo-box">
-              <img src="/logo to add.png" alt="Partner Logo" />
+              <img src="/logo to add.png" alt="Partner Logo" loading="lazy" decoding="async" />
             </div>
           </div>
 
@@ -569,7 +571,7 @@ export function Footer() {
             </div>
             <div className="footer-socials">
               <a href="https://www.facebook.com/ggsutilities/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i className="fa-brands fa-facebook-f"></i></a>
-              <a href="https://www.instagram.com/ggs.utilities/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
+              <a href="https://www.instagram.com/ggs_utilities/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
               <a href="https://www.linkedin.com/company/ggs-utilities/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i className="fa-brands fa-linkedin-in"></i></a>
             </div>
           </div>
