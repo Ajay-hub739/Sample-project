@@ -276,7 +276,7 @@ function WhyChoose() {
       <div className="section-container">
         <div className="why-header">
           <span className="why-label">WHY CHOOSE GGS UTILITIES?</span>
-          <h1 className="why-title">We Start By Understanding Your Unique<br />Needs And Goals.</h1>
+          <h2 className="why-title">We Start By Understanding Your Unique<br />Needs And Goals.</h2>
         </div>
         <div className="why-cards">
           {cards.map((c, i) => (
@@ -456,7 +456,7 @@ function Testimonials() {
         </div>
         <div className="testi-header-col">
           <p className="testi-label fade-up">Client Testimonials</p>
-          <h1 className="testi-title fade-up">Hear from Our Satisfied Clients</h1>
+          <h2 className="testi-title fade-up">Hear from Our Satisfied Clients</h2>
         </div>
       </div>
     </section>
