@@ -595,7 +595,11 @@ export function Footer() {
    HOME COMPONENT
 ══════════════════════════════════════ */
 export default function Home() {
-  useSEO("GGS Utilities | Reliable Energy & Water Solutions", "Discover affordable business energy, gas, water, and telecom solutions with GGS Utilities. We provide seamless connections and transparent pricing.");
+  useSEO(
+    "GGS Utilities | Reliable Energy & Water Solutions",
+    "Discover affordable business energy, gas, water, and telecom solutions with GGS Utilities. We provide seamless connections and transparent pricing.",
+    "business energy, business utilities, business electricity, business gas, business broadband, business water, business telecoms"
+  );
   useScrollAnimation();
   return (
     <>

@@ -39,12 +39,12 @@ function BlogGrid({ posts, loading, error }) {
           marginBottom: '80px',
           border: '1px solid #eaeaea'
         }}>
-          <div style={{ position: 'relative', overflow: 'hidden', minHeight: '350px' }}>
+          <div style={{ position: 'relative', overflow: 'hidden', minHeight: '350px', backgroundColor: '#f3f5f4' }}>
             <Link to={`/blog/${featuredPost.slug}`} style={{ display: 'block', height: '100%' }}>
               <img 
                 src={featuredPost.image} 
                 alt={featuredPost.title} 
-                style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
+                style={{ width: '100%', height: '100%', objectFit: 'contain' }}
               />
             </Link>
           </div>
